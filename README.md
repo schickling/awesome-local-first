@@ -22,6 +22,7 @@ A list of projects built following the [local-first concept](https://www.inkands
 - [Bangle-io](https://github.com/bangle-io/bangle-io): A web only WYSIWYG note taking app that saves notes locally in markdown format.
 - [TidGi](https://github.com/tiddly-gittly/TidGi-Desktop): Customizable personal knowledge-base with git as backup manager.
 - [TiddlyWiki5](https://github.com/Jermolene/TiddlyWiki5): A self-contained JavaScript wiki for the browser, Node.js, AWS Lambda etc, works in local-first.
+- [TinyBench.Tools](https://tinybench.tools): 106 browser tools for PDFs, images, media, code and text, plus on-device AI. Files never leave the device, there's no account, it works offline after one visit, and it can be self-hosted with Docker. Source-available ([GitHub](https://github.com/techeretic/TinyBench.Tools), FSL-1.1-ALv2).
 - [Volon](https://github.com/danielgolden/volon): Volón is a plain text, markdown-focused, local-first notes app with text-editing keyboard shortcuts.
   
 *Libraries*
