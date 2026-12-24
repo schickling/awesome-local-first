@@ -23,6 +23,7 @@ A list of projects built following the [local-first concept](https://www.inkands
 - [TidGi](https://github.com/tiddly-gittly/TidGi-Desktop): Customizable personal knowledge-base with git as backup manager.
 - [TiddlyWiki5](https://github.com/Jermolene/TiddlyWiki5): A self-contained JavaScript wiki for the browser, Node.js, AWS Lambda etc, works in local-first.
 - [Volon](https://github.com/danielgolden/volon): Volón is a plain text, markdown-focused, local-first notes app with text-editing keyboard shortcuts.
+- [Word Atlas (Ciguang)](https://github.com/designfuchen/word-atlas): An open-source (CC BY 4.0, 6,200+ stars) 7,298-word illustrated English vocabulary dataset paired with a local-first, 100% offline SQLite & FSRS-6 [iOS app](https://apps.apple.com/app/id6827459612) and zero-signup [web explorer](https://0xlei.tech/words/).
   
 *Libraries*
 
