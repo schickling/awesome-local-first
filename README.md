@@ -27,6 +27,7 @@ A list of projects built following the [local-first concept](https://www.inkands
 *Libraries*
 
 - [automerge](https://github.com/automerge/automerge) - A JSON-like data structure (a CRDT) that can be modified concurrently by different users, and merged again automatically.
+- [fibrine](https://github.com/elcoosp/fibrine) - A CRDT library for Blood with LWW/MV registers, OR-Set, PN-counter, RGA/Fugue text, undo and Merkle range sync.
 - [hypercore](https://github.com/hypercore-protocol/hypercore) - Hypercore is a secure, distributed append-only log.
 
 *Social Networks*
