@@ -18,6 +18,7 @@ A list of projects built following the [local-first concept](https://www.inkands
 *Projects*
 
 - [Actual](https://actualbudget.com): Actual is a super fast privacy-focused app for managing your finances
+- [Keepfold](https://github.com/alenissacsam-2/keepfold): Local memory for AI apps, kept as plain Markdown and JSONL notes in a folder you pick. Claude, Cursor, Codex and Gemini CLI read and add to it through MCP. No account, free, MIT.
 - [AFFiNE](https://affine.pro): AFFiNE is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.
 - [Bangle-io](https://github.com/bangle-io/bangle-io): A web only WYSIWYG note taking app that saves notes locally in markdown format.
 - [TidGi](https://github.com/tiddly-gittly/TidGi-Desktop): Customizable personal knowledge-base with git as backup manager.
